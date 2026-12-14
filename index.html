@@ -20,7 +20,7 @@
   <body>
     <!-- Navbar start -->
     <nav class="navbar">
-      <a href="#" class="navbar-logo">tani<span>makmur</span>.</a>
+      <a href="index2.html" class="navbar-logo">tani<span>makmur</span>.</a>
 
       <div class="navbar-nav" id="primary-navigation">
         <a href="#home">Beranda</a>
@@ -128,6 +128,11 @@
       <p id="search-status" aria-live="polite">
         Masukkan nama produk untuk mulai mencari.
       </p>
+      <ul
+        id="search-results"
+        class="search-results"
+        aria-label="Hasil pencarian"
+      ></ul>
     </form>
 
     <aside
@@ -214,30 +219,30 @@
     <section class="hero" id="home">
       <!-- Konten halaman Home -->
       <main class="content">
-        <h1>Bibit Sayuran <span>Berkualitas</span> untuk Kebun Anda</h1>
-        <p>
+        <h1 id="hero-title">Bibit Sayuran <span>Berkualitas</span> untuk Kebun Anda</h1>
+        <p id="hero-description">
           Temukan bibit cabai, sawi, tomat, dan terong pilihan untuk memulai
           kebun di rumah.
         </p>
-        <a href="#menu" class="cta">Lihat Produk</a>
+        <a href="#menu" class="cta" id="hero-button">Lihat Produk</a>
       </main>
     </section>
     <!-- Hero Section end -->
 
     <!-- About Section start -->
     <section id="about" class="about">
-      <h2><span>Tentang</span> Kami</h2>
+      <h2 id="about-heading"><span>Tentang</span> Kami</h2>
       <div class="row">
         <div class="about-img">
           <img src="img/tentang-kami.jpg.jpg" alt="Tentang Kami" />
         </div>
         <div class="content">
-          <h3>Menyediakan bibit berkualitas dan mendukung petani lokal</h3>
-          <p>
+          <h3 id="about-subheading">Menyediakan bibit berkualitas dan mendukung petani lokal</h3>
+          <p id="about-paragraph-one">
             Tani Makmur membantu Anda mendapatkan bibit sayuran pilihan dari
             petani mitra dengan mudah.
           </p>
-          <p>
+          <p id="about-paragraph-two">
             Setiap bibit dipilih dengan cermat dan dikemas dengan baik agar
             siap ditanam. Kami berkomitmen mendukung petani lokal dan membantu
             masyarakat memulai kebun yang produktif.
@@ -250,7 +255,7 @@
     <!-- Menu Section start -->
     <section id="menu" class="menu">
       <h2><span>Produk</span> Pilihan Kami</h2>
-      <p class="catalog-note">
+      <p class="catalog-note" id="catalog-description">
         Pilih bibit sayuran berkualitas untuk kebun rumah atau lahan pertanian.
       </p>
       <div class="product-list" id="product-list">
@@ -363,22 +368,26 @@
 
     <!-- Contact Section start -->
     <section id="contact" class="contact">
-      <h2><span>Kontak</span> Kami</h2>
-      <p>
+      <h2 id="contact-heading"><span>Kontak</span> Kami</h2>
+      <p id="contact-description">
         Ada pertanyaan atau ingin memesan? Kami siap membantu melalui WhatsApp.
       </p>
       <ul>
         <li>
           WhatsApp Admin:
-          <a href="https://wa.me/6283128451393">0831 2845 1393</a>
+          <a id="contact-whatsapp" href="https://wa.me/6283128451393">0831 2845 1393</a>
         </li>
-        <li>Email: info@tanimakmur.com</li>
-        <li>Alamat: Kotabumi, Lampung Utara, Lampung</li>
+        <li>Email: <span id="contact-email">info@tanimakmur.com</span></li>
+        <li>Alamat: <span id="contact-address">Kotabumi, Lampung Utara, Lampung</span></li>
       </ul>
     </section>
     <!-- Contact Section end -->
 
     <!-- MY Javascript -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="CSS/js/supabase-config.js"></script>
+    <script src="CSS/js/supabase-client.js"></script>
     <script src="CSS/js/script.js"></script>
+    <script src="CSS/js/online-store.js"></script>
   </body>
 </html>
